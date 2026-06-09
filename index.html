@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Girl 🌌</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <div id="canvas-container"></div>
+
+    <div id="card-inicio" class="card">
+        <h1>For the Love of My Life ❤️</h1>
+        <p>Una pequeña experiencia galáctica diseñada especialmente para ti, que eres mi universo entero.</p>
+        <button onclick="iniciarExperiencia()">Iniciar Experiencia</button>
+    </div>
+
+    <div id="music-control" class="music-btn oculto" onclick="toggleMusica()">
+        <span id="music-icon">⏸️</span> <span id="music-text">Pausar</span>
+    </div>
+
+    <audio id="musicaFondo" src="risk-it-all.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
